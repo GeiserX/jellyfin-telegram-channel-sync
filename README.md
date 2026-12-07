@@ -52,7 +52,7 @@ Part of the same family: [quality-gate](https://github.com/GeiserX/quality-gate)
 Some links below are referral links — using them supports this project at no extra cost to you.
 
 - [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342): a managed seedbox, for a Jellyfin server this sync can manage.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run Jellyfin and this sync with Docker.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run Jellyfin and this sync with Docker.
 
 Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
