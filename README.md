@@ -51,6 +51,7 @@ Part of the same family: [quality-gate](https://github.com/GeiserX/quality-gate)
 
 If you are setting up the Jellyfin server this sync manages, these pair well with it:
 
+- **[Unraid](https://unraid.net/pricing?via=b4de8c)** — NAS and Docker/VM OS to run Jellyfin and this sync on your own homelab server; the sync installs from the Community Applications tab via `GeiserX/docker-templates`.
 - **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox with Jellyfin, for a media server this sync can manage.
 - **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run Jellyfin and this sync with Docker; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
