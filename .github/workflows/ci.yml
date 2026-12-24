@@ -23,7 +23,7 @@ jobs:
       # No environment variables: configuration is parsed in a function, not at
       # import time, so the test suite needs none.
       - run: pytest --cov=app --cov-report=xml -v
-      - uses: codecov/codecov-action@v7
+      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         if: github.event_name == 'push' && matrix.python-version == '3.13'
         with:
           fail_ci_if_error: false
